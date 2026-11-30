@@ -4,11 +4,9 @@ A Jupyter notebook project for classifying rice leaf images into three disease c
 
 ## Project contents
 
-- `Rice_Leaf_Disease_Detection_Run_Locally.ipynb` — the main notebook; run its cells from top to bottom.
+- `Rice_Leaf_Disease_Detection.ipynb` — the main notebook; run its cells from top to bottom.
 - `Data/` — image folders and the original dataset archives.
 - `outputs/` — example charts and CSV reports. Running the notebook regenerates these files.
-
-The empty `Rice_Leaf_Disease_Detection.ipynb` is retained from the original project.
 
 ## Run locally
 
@@ -18,7 +16,7 @@ The empty `Rice_Leaf_Disease_Detection.ipynb` is retained from the original proj
    python -m pip install jupyter
    ```
 
-2. Clone this repository and open `Rice_Leaf_Disease_Detection_Run_Locally.ipynb` in Jupyter.
+2. Clone this repository and open `Rice_Leaf_Disease_Detection.ipynb` in Jupyter.
 3. Run the notebook from top to bottom. Its first cell installs any missing Python packages into the notebook's active environment, including TensorFlow.
 4. Keep the extracted `Data/` folder beside the notebook. The setup cell searches the current directory and its parents for `Data/`. If it is elsewhere, set `DATA_DIR_OVERRIDE` in the setup cell to its path.
 
