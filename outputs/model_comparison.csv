@@ -1,0 +1,6 @@
+Model,Training,Accuracy,Balanced Accuracy
+RBF SVM,No augmentation,0.7,0.7000000000000001
+Random Forest,No augmentation,0.7,0.7000000000000001
+Logistic Regression,No augmentation,0.7,0.6999999999999998
+KNN,No augmentation,0.6666666666666666,0.6666666666666666
+RBF SVM,Augmented,0.6666666666666666,0.6666666666666666
